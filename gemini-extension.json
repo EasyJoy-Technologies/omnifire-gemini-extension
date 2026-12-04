@@ -1,0 +1,16 @@
+{
+  "name": "omnifire",
+  "version": "1.0.0",
+  "description": "Draft, schedule and publish social media posts, reply to comments and reviews, and track results with OmniFire.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "omnifire": {
+      "httpUrl": "https://mcp.omnifire.app/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "https://omnifire.app/oauth/clients/gemini-cli.json",
+        "scopes": ["omnifire:read", "omnifire:write", "offline_access"]
+      }
+    }
+  }
+}
