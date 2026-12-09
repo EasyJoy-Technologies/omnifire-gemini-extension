@@ -30,7 +30,7 @@ Sign-in uses OmniFire's published client ID (`https://omnifire.app/oauth/clients
 
 ## Links
 
-- Documentation and support: https://www.omnifire.app/features/ai-connections/
+- Setup guide and support: https://www.omnifire.app/integrations/gemini-cli/
 - Privacy policy: https://omnifire.app/privacy
 - Terms of service: https://omnifire.app/terms
 - Contact: support@nicematrix.ca
